@@ -41,7 +41,7 @@ const CatSpinComponent = () => {
   return (<div style={{width: '50%', position: 'relative'}}>
     <video
       ref={videoRef}
-      src="/cat-maxwell.mp4"
+      src="/casi.today/cat-maxwell.mp4"
       style={{width: '100%'}}
     />
     {!isVideoVisible && (
